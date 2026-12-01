@@ -1,0 +1,69 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1787327614060,
+      "tag": "0000_lumpy_the_anarchist",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1787329557540,
+      "tag": "0001_glossy_violations",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1787345283088,
+      "tag": "0002_curvy_blindfold",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "5",
+      "when": 1787359402369,
+      "tag": "0003_talented_talkback",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "5",
+      "when": 1787359482864,
+      "tag": "0004_typical_kingpin",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "5",
+      "when": 1787360537885,
+      "tag": "0005_woozy_krista_starr",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "5",
+      "when": 1787360675795,
+      "tag": "0006_puzzling_toro",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "5",
+      "when": 1787365543447,
+      "tag": "0007_condemned_the_liberteens",
+      "breakpoints": true
+    },
+    {
+      "idx": 8,
+      "version": "5",
+      "when": 1787382355826,
+      "tag": "0008_dazzling_punisher",
+      "breakpoints": true
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+app/management/__init__.py
+app/management/commands/__init__.py
+app/management/commands/cleanup_duplicate_terms.py
+app/management/commands/create_terms_for_classes.py
+app/management/commands/fix_exam_term.py
+app/management/commands/generate_qr_codes.py
+app/management/commands/mark_absent_students.py
+app/management/commands/mark_absent_teachers.py
+app/management/commands/process_fee_reminders.py
+app/management/commands/process_notification_rules.py
+app/management/commands/prune_cognitive_events.py

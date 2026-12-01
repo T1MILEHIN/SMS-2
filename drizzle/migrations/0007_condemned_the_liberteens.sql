@@ -1,0 +1,1 @@
+ALTER TABLE `portal_users` ADD `address` text;

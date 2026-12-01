@@ -1,0 +1,1 @@
+ALTER TABLE `portal_sessions` ADD `active_role` varchar(32);
